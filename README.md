@@ -5,6 +5,7 @@
 </p>
 
 <h3 align="center">Keyframe-Conditioned Cinematic Video Generation with Narrative Pacing Control</h3>
+<h2 align="center">✨ ICLR 2027 ✨</h2>
 
 <p align="center">
   <a href="#">Zhida Zhang</a><sup>1</sup>,
@@ -46,17 +47,17 @@ In this paper, we propose **SmartDirector**, a framework that enhances the narra
 
 
 ## 🔥 Updates
-
+- __[2026.12.17]__:  🎉 **SmartDirector has been accepted to ICLR 2027!**
 - __[2026.05.28]__: Release the [project page](https://orange-3dv-team.github.io/SmartDirector/).
 - __[2026.05.28]__: Paper released on [arXiv](https://arxiv.org/abs/2605.27891).
 
-## 📅 Open Source Plan
+## 📦 Code and Data Availability
 
-The following content of this project will be open-sourced at the appropriate time:
+Due to internal company policies, we are unable to publicly release
+the source code and dataset of SmartDirector.
 
-### ⏳ Coming Soon
-
-- **💾 Code & Dataset**: The release of this code and dataset are subject to a corporate compliance and security review.
+We sincerely appreciate your interest in our work and thank you
+for your understanding.
 
 ## 💭 ETHICAL CONSIDERATIONS
 
